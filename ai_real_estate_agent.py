@@ -262,7 +262,7 @@ def main():
 
     # Try to get keys from environment first
     firecrawl_key = os.environ.get('FIRECRAWL_API_KEY')
-    openai_key =  os.environ.get('GOOGLE_API_KEY') #'AIzaSyBFJikVub5H_v7zZdQ-SRCjw1dRcIAYHmw' # os.environ.get('GEMINI_API_KEY')
+    openai_key =  os.environ.get('GOOGLE_API_KEY') # os.environ.get('GEMINI_API_KEY')
     st.session_state.model_id = 'gemini-2.0-pro-exp-02-05'
 
     if not firecrawl_key or not openai_key:
